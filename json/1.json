@@ -1,0 +1,10 @@
+{
+    "1": {
+        "id": 1,
+        "name": "Мастер и Маргарита",
+        "author": "М. Булгаков",
+        "price": 450,
+        "img": "images\/master_i_margarita.jpg",
+        "count": 1
+    }
+}

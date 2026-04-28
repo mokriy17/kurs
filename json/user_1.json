@@ -1,0 +1,34 @@
+{
+    "3": {
+        "id": 3,
+        "name": "1984",
+        "author": "Дж. Оруэлл",
+        "price": 390,
+        "img": "images\/1984.jpg",
+        "count": 1
+    },
+    "1": {
+        "id": 1,
+        "name": "Мастер и Маргарита",
+        "author": "М. Булгаков",
+        "price": 450,
+        "img": "images\/master_i_margarita.jpg",
+        "count": 1
+    },
+    "7": {
+        "id": 7,
+        "name": "Гарри Поттер и философский камень",
+        "author": "Дж. Роулинг",
+        "price": 500,
+        "img": "images\/harry1.jpg",
+        "count": 1
+    },
+    "2": {
+        "id": 2,
+        "name": "Преступление и наказание",
+        "author": "Ф. Достоевский",
+        "price": 380,
+        "img": "images\/crime_and_punishment.jpg",
+        "count": 1
+    }
+}
